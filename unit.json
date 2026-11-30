@@ -14,7 +14,7 @@
       "label": [
         {
           "lang": "de",
-          "value": "Stimulus"
+          "value": "Aufgabe"
         }
       ],
       "entries": [
@@ -64,6 +64,20 @@
           }
         },
         {
+          "id": "iqb_feature_db",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Spezifische Fähigkeiten"
+            }
+          ],
+          "type": "VOCABULARY",
+          "parameters": {
+            "url": "https://w3id.org/iqb/v32/dm/",
+            "allowMultipleValues": false
+          }
+        },
+        {
           "id": "iqb_transcript",
           "label": [
             {
@@ -88,72 +102,9 @@
           "parameters": {
             "url": "https://w3id.org/iqb/v32/st/",
             "allowMultipleValues": true,
-            "maxLevel": 1,
             "selectionMode": "IN_FORM"
           }
         },
-        {
-          "id": "iqb_player",
-          "label": [
-            {
-              "lang": "de",
-              "value": "Player"
-            }
-          ],
-          "type": "VOCABULARY",
-          "parameters": {
-            "url": "https://w3id.org/iqb/v32/ap/",
-            "allowMultipleValues": true
-          }
-        },
-        {
-          "id": "iqb_type_test",
-          "label": [
-            {
-              "lang": "de",
-              "value": "Testtyp"
-            }
-          ],
-          "type": "VOCABULARY",
-          "parameters": {
-            "url": "https://w3id.org/iqb/v32/tt/",
-            "allowMultipleValues": true
-          }
-        },
-        {
-          "id": "iqb_redirekt",
-          "label": [
-            {
-              "lang": "de",
-              "value": "Automatische Weiterleitung"
-            }
-          ],
-          "type": "BOOLEAN",
-          "parameters": {
-            "trueLabel": [
-              {
-                "lang": "de",
-                "value": "ja"
-              }
-            ],
-            "falseLabel": [
-              {
-                "lang": "de",
-                "value": "nein"
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "label": [
-        {
-          "lang": "de",
-          "value": "Antwort"
-        }
-      ],
-      "entries": [
         {
           "id": "iqb_number_response",
           "label": [
@@ -227,6 +178,58 @@
               {
                 "lang": "de",
                 "value": "Computertastatur"
+              }
+            ]
+          }
+        },
+        {
+          "id": "iqb_player",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Player"
+            }
+          ],
+          "type": "VOCABULARY",
+          "parameters": {
+            "url": "https://w3id.org/iqb/v32/ap/",
+            "allowMultipleValues": true
+          }
+        },
+        {
+          "id": "iqb_type_test",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Testtyp"
+            }
+          ],
+          "type": "VOCABULARY",
+          "parameters": {
+            "url": "https://w3id.org/iqb/v32/tt/",
+            "allowMultipleValues": true
+          }
+        },
+        {
+          "id": "iqb_redirekt",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Automatische Weiterleitung"
+            }
+          ],
+          "type": "BOOLEAN",
+          "parameters": {
+            "trueLabel": [
+              {
+                "lang": "de",
+                "value": "ja"
+              }
+            ],
+            "falseLabel": [
+              {
+                "lang": "de",
+                "value": "nein"
               }
             ]
           }
