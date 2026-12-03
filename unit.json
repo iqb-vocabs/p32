@@ -101,8 +101,7 @@
           "type": "VOCABULARY",
           "parameters": {
             "url": "https://w3id.org/iqb/v32/st/",
-            "allowMultipleValues": true,
-            "selectionMode": "IN_FORM"
+            "allowMultipleValues": true
           }
         },
         {

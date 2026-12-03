@@ -20,7 +20,7 @@ ID of profile: [https://w3id.org/iqb/p32/unit/](https://w3id.org/iqb/p32/unit/)
 | Kompetenzbereich | [Vokabular](https://w3id.org/iqb/v12/s1/) | url: '[https://w3id.org/iqb/v12/s1/](https://w3id.org/iqb/v12/s1/)', Einmalauswahl, Zeige nur erste Ebene, Dialogbox | w8 |
 | Spezifische Fähigkeiten | [Vokabular](https://w3id.org/iqb/v32/dm/) | url: '[https://w3id.org/iqb/v32/dm/](https://w3id.org/iqb/v32/dm/)', Einmalauswahl, Dialogbox | iqb_feature_db |
 | Hörsequenz Transkript | Text | Mehrzeilig, Sprache(n): de   | iqb_transcript |
-| Stimulusformat | [Vokabular](https://w3id.org/iqb/v32/st/) | url: '[https://w3id.org/iqb/v32/st/](https://w3id.org/iqb/v32/st/)', Mehrfachauswahl, integrierte Darstellung | iqb_stimulusformat |
+| Stimulusformat | [Vokabular](https://w3id.org/iqb/v32/st/) | url: '[https://w3id.org/iqb/v32/st/](https://w3id.org/iqb/v32/st/)', Mehrfachauswahl, Dialogbox | iqb_stimulusformat |
 | Anzahl Antwortmöglichkeiten | [Vokabular](https://w3id.org/iqb/v32/am/) | url: '[https://w3id.org/iqb/v32/am/](https://w3id.org/iqb/v32/am/)', Einmalauswahl, Dialogbox | iqb_number_response |
 | Mehrfachantwort | Ja/Nein | Text für WAHR: ja, Text für FALSCH: nein | iqb_multiple_response |
 | Antwortformat | [Vokabular](https://w3id.org/iqb/v32/st/) | url: '[https://w3id.org/iqb/v32/st/](https://w3id.org/iqb/v32/st/)', Mehrfachauswahl, Zeige nur erste Ebene, Dialogbox | iqb_response_format |
